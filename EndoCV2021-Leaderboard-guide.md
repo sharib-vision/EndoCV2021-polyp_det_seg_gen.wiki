@@ -14,7 +14,7 @@ Welcome to the EndoCV2021-polyp_det_seg_gen leaderboard wiki!
 
 - Zip your folder `test_1' folder
 
-- [Upload your submission here](https://endocv2021.grand-challenge.org/evaluation/polyp-segmentation-testing-generalisability/submissions/create/)
+- [Upload your **segmentation** submission here](https://endocv2021.grand-challenge.org/evaluation/polyp-segmentation-testing-generalisability/submissions/create/)
 
 **Detection leaderboard:**
 
