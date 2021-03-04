@@ -16,6 +16,8 @@ Welcome to the EndoCV2021-polyp_det_seg_gen leaderboard wiki!
 
 - [Upload your **segmentation** submission here](https://endocv2021.grand-challenge.org/evaluation/polyp-segmentation-testing-generalisability/submissions/create/)
 
+- Note: all files in segmentation should be ``fileName_mask.jpg``
+
 **Detection leaderboard:**
 
 - Folder structure and files that need to be inside your submission:
