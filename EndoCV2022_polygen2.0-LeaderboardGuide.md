@@ -26,7 +26,7 @@
 
 > EndoCV2022/detection/round1.json
 
-> EndoCV2021/detection/round2.json
+> EndoCV2022/detection/round2.json
 
 > Put it inside `test_1' folder (or as you like to keep track of your scores)
 
