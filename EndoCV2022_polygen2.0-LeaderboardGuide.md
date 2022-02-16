@@ -1,1 +1,37 @@
 ### Submitting your inference masks at different test rounds
+
+**Segmentation leaderboard:**
+- Please follow below folder structure:
+*make sure each of the folder contains the exact number of files as in provided for the inference and located in right folder*
+
+> EndoCV2022/segmentation/round1/#yourMasks (all masks should be in .tif format)
+
+> EndoCV2022/segmentation/round2/#yourMasks (all masks should be in .tif format)
+
+> Put it inside `test_1' folder (or as you like to keep track of your scores)
+
+- Zip your folder `test_1' folder
+
+- [Upload your **segmentation** submission TBD](unknown)
+
+- Note: all files in segmentation should be ``fileName.tif``
+
+**Detection leaderboard:**
+
+- Folder structure and files that need to be inside your submission:
+
+- To convert all your predictions from VOC to json (single file), [please see here](https://github.com/sharibox/EndoCV2021-polyp_det_seg_gen/blob/main/voc2jsonCOCO.py)
+
+- [Other conversions like yolo2voc can be found here](https://github.com/sharibox/EAD2019)
+
+> EndoCV2022/detection/round1.json
+
+> EndoCV2021/detection/round2.json
+
+> Put it inside `test_1' folder (or as you like to keep track of your scores)
+
+- Zip your folder `test_1' folder
+
+- [Upload your **detection** submission TBD](unknown)
+
+``Wait for the result to appear. Due to large amount of data, this might take a while (approximately 10 mins..., please do not send us any email before this!!!) ``
