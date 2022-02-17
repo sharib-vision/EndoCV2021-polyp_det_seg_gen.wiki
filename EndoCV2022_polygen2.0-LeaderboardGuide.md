@@ -4,9 +4,9 @@
 - Please follow below folder structure:
 *make sure each of the folder contains the exact number of files as in provided for the inference and located in right folder*
 
-> TeamName/segmentation/round1/#yourMasks (all masks should be in .tif format)
+> TeamName/segmentation/round1/#yourMasks (all masks should be in .tif format)--> make sure you can visualise using ImageJ - Corrupted masks will throw exceptions and not provide you metrics)
 
-> TeamName/segmentation/round1/#yourMasks (all masks should be in .tif format --> make sure you can visualise using ImageJ - Corrupted masks will throw exceptions and not provide you metrics)
+> TeamName/segmentation/round2/#yourMasks (all masks should be in .tif format --> make sure you can visualise using ImageJ - Corrupted masks will throw exceptions and not provide you metrics)
 
 - Zip your folder and [Upload your **segmentation** submission](https://endocv2022.grand-challenge.org/evaluation/segmentation-task-for-round-i-polypgen20/submissions/create/)
 
